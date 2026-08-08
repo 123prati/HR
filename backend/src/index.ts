@@ -1,7 +1,8 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
-import { AzureKeyCredential, OpenAIClient } from '@azure/openai';
+import { AzureKeyCredential } from '@azure/core-auth';
+import { OpenAIClient } from '@azure/openai';
 
 dotenv.config();
 
