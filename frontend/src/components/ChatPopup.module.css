@@ -1,0 +1,116 @@
+.popupWrapper {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 200;
+}
+
+.launcher {
+  width: 120px;
+  height: 48px;
+  border-radius: 999px;
+  background: #1f3a5f;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 14px 30px rgba(31, 58, 95, 0.22);
+}
+
+.chatWindow {
+  width: 380px;
+  max-height: 560px;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+  margin-top: 14px;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 18px;
+  background: #1f3a5f;
+  color: white;
+  font-weight: 700;
+}
+
+.closeButton {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.messages {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  background: #f5f7fa;
+}
+
+.message {
+  max-width: 85%;
+  padding: 12px 14px;
+  border-radius: 18px;
+  line-height: 1.5;
+}
+
+.assistant {
+  align-self: flex-start;
+  background: #ffffff;
+  border: 1px solid #dfe4eb;
+}
+
+.user {
+  align-self: flex-end;
+  background: #2e8b76;
+  color: white;
+}
+
+.typing {
+  align-self: flex-start;
+  font-style: italic;
+  color: #6b7b8c;
+}
+
+.inputRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  padding: 16px;
+  background: white;
+}
+
+.inputRow input {
+  width: 100%;
+  border: 1px solid #ced4db;
+  border-radius: 16px;
+  padding: 12px 14px;
+  outline: none;
+}
+
+.inputRow button {
+  padding: 0 18px;
+  border-radius: 16px;
+  background: #1f3a5f;
+  color: white;
+  font-weight: 700;
+}
+
+.inputRow button:disabled {
+  background: #6b7b8c;
+  cursor: not-allowed;
+}
+
+.error {
+  padding: 10px 16px;
+  color: #b00020;
+  background: #fff1f1;
+}

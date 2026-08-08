@@ -1,0 +1,8 @@
+{
+  "employees": [
+    { "name": "Maya Patel", "role": "HR Manager", "department": "Human Resources", "email": "maya.patel@peoplehub.com" },
+    { "name": "Jonas Rivera", "role": "Payroll Analyst", "department": "Finance", "email": "jonas.rivera@peoplehub.com" },
+    { "name": "Simone Lewis", "role": "People Operations Specialist", "department": "Human Resources", "email": "simone.lewis@peoplehub.com" },
+    { "name": "Amir Chen", "role": "Benefits Coordinator", "department": "People Services", "email": "amir.chen@peoplehub.com" }
+  ]
+}

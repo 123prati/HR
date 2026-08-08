@@ -1,0 +1,32 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: white;
+  border-right: 1px solid #dde2eb;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f3a5f;
+  margin-bottom: 32px;
+}
+
+.navItem {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+  transition: background 0.2s ease;
+}
+
+.navItem:hover {
+  background: #f0f4fb;
+}
+
+.active {
+  background: #2e8b76;
+  color: white;
+}

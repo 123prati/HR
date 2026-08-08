@@ -1,0 +1,169 @@
+.pageGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.greetingCard,
+.panel,
+.announcementsCard {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.statCard {
+  padding: 20px;
+  border-radius: 18px;
+  background: #f5f7fa;
+}
+
+.statLabel {
+  color: #6b7b8c;
+  margin-bottom: 10px;
+}
+
+.statValue {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f3a5f;
+}
+
+.statDetail {
+  margin-top: 8px;
+  color: #6b7b8c;
+}
+
+.announcementsCard h3 {
+  margin-top: 0;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e9f0;
+  text-align: left;
+}
+
+.table th {
+  color: #1f3a5f;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.approved {
+  background: #d6f0e8;
+  color: #1f3a5f;
+}
+
+.pending {
+  background: #fff5d1;
+  color: #8a6c2b;
+}
+
+.denied {
+  background: #fde6e9;
+  color: #a12f3b;
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.form input,
+.form select {
+  padding: 12px 14px;
+  border: 1px solid #d2d8e2;
+  border-radius: 14px;
+}
+
+.form button {
+  width: fit-content;
+  padding: 12px 22px;
+  background: #2e8b76;
+  color: white;
+  border-radius: 16px;
+  font-weight: 700;
+}
+
+.helpText {
+  font-size: 14px;
+  color: #1f3a5f;
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.searchRow input {
+  max-width: 320px;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d2d8e2;
+  border-radius: 16px;
+}
+
+.accordionList {
+  display: grid;
+  gap: 16px;
+}
+
+.accordionItem {
+  border: 1px solid #dfe4eb;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.accordionButton {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background: #ffffff;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.accordionPanel {
+  padding: 18px 20px;
+  background: #f8fafd;
+  color: #1a1a1a;
+  line-height: 1.7;
+}

@@ -1,0 +1,7 @@
+{
+  "requests": [
+    { "type": "Vacation", "status": "Approved", "from": "2026-06-10", "to": "2026-06-14" },
+    { "type": "Sick", "status": "Pending", "from": "2026-06-21", "to": "2026-06-22" },
+    { "type": "Personal", "status": "Denied", "from": "2026-05-05", "to": "2026-05-06" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "greeting": "Welcome back, Alex.",
+  "stats": [
+    { "label": "Leave Balance", "value": "12 days", "detail": "Remaining this year" },
+    { "label": "Pending Requests", "value": "2", "detail": "Awaiting manager review" },
+    { "label": "Next Payday", "value": "June 30, 2026", "detail": "2 weeks away" }
+  ],
+  "announcements": [
+    "Open enrollment starts July 1 for healthcare and benefits.",
+    "New parental leave policy is effective August 15.",
+    "Submit your Q2 performance self-review by June 25."
+  ]
+}

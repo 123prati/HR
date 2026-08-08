@@ -1,0 +1,8 @@
+{
+  "policies": [
+    { "title": "Remote Work Expectations", "body": "Employees may work remotely up to two days per week with manager approval and must remain accessible during core business hours." },
+    { "title": "Time Off Policy", "body": "Requests for vacation or personal time should be submitted at least two weeks in advance. Sick leave should be reported as soon as possible." },
+    { "title": "Benefits Enrollment", "body": "Open enrollment is held annually in the summer. Eligible employees can enroll in medical, dental, vision, and retirement benefits." },
+    { "title": "Payroll Schedule", "body": "Payroll is processed on the last business day of each month. Direct deposit instructions must be confirmed before the first payroll run." }
+  ]
+}
